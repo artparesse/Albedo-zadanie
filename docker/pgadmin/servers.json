@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Booking App PostgreSQL",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "booking_app",
+      "Username": "booking_user",
+      "SSLMode": "prefer"
+    }
+  }
+}
